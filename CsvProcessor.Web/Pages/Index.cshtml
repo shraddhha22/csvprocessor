@@ -1,0 +1,55 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to CSV Processor</h1>
+    <p class="lead">A powerful tool to process CSV files and store data in your database.</p>
+
+    <div class="mt-4">
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a asp-page="/Dashboard/Index" class="btn btn-primary btn-lg">
+                <i class="bi bi-speedometer2"></i> Go to Dashboard
+            </a>
+        }
+        else
+        {
+            <a asp-page="/Account/Register" class="btn btn-primary btn-lg me-2">
+                <i class="bi bi-person-plus"></i> Get Started
+            </a>
+            <a asp-page="/Account/Login" class="btn btn-outline-primary btn-lg">
+                <i class="bi bi-box-arrow-in-right"></i> Login
+            </a>
+        }
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-upload text-primary"></i> Upload CSV</h5>
+                    <p class="card-text">Specify a network file path to your CSV file for processing.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-gear text-success"></i> Auto Processing</h5>
+                    <p class="card-text">Files are processed automatically with progress tracking.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title"><i class="bi bi-database text-info"></i> Database Storage</h5>
+                    <p class="card-text">All CSV data is stored securely in PostgreSQL database.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,293 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/CsvProcessor.Web.csproj": {}
+  },
+  "projects": {
+    "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/CsvProcessor.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/CsvProcessor.Application.csproj",
+        "projectName": "CsvProcessor.Application",
+        "projectPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/CsvProcessor.Application.csproj",
+        "packagesPath": "/home/vedant-naidu/.nuget/packages/",
+        "outputPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vedant-naidu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/CsvProcessor.Domain.csproj": {
+                "projectPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/CsvProcessor.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/vedant-naidu/.dotnet/sdk/6.0.428/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/CsvProcessor.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/CsvProcessor.Domain.csproj",
+        "projectName": "CsvProcessor.Domain",
+        "projectPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/CsvProcessor.Domain.csproj",
+        "packagesPath": "/home/vedant-naidu/.nuget/packages/",
+        "outputPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vedant-naidu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/vedant-naidu/.dotnet/sdk/6.0.428/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Infrastructure/CsvProcessor.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Infrastructure/CsvProcessor.Infrastructure.csproj",
+        "projectName": "CsvProcessor.Infrastructure",
+        "projectPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Infrastructure/CsvProcessor.Infrastructure.csproj",
+        "packagesPath": "/home/vedant-naidu/.nuget/packages/",
+        "outputPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vedant-naidu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/CsvProcessor.Application.csproj": {
+                "projectPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/CsvProcessor.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "CsvHelper": {
+              "target": "Package",
+              "version": "[30.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[6.32.0, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[6.32.0, )"
+            },
+            "Unity": {
+              "target": "Package",
+              "version": "[5.11.10, )"
+            },
+            "Unity.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[5.11.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/vedant-naidu/.dotnet/sdk/6.0.428/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/CsvProcessor.Web.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/CsvProcessor.Web.csproj",
+        "projectName": "CsvProcessor.Web",
+        "projectPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/CsvProcessor.Web.csproj",
+        "packagesPath": "/home/vedant-naidu/.nuget/packages/",
+        "outputPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/vedant-naidu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Infrastructure/CsvProcessor.Infrastructure.csproj": {
+                "projectPath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Infrastructure/CsvProcessor.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "target": "Package",
+              "version": "[6.0.29, )"
+            },
+            "Unity": {
+              "target": "Package",
+              "version": "[5.11.10, )"
+            },
+            "Unity.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[5.11.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/vedant-naidu/.dotnet/sdk/6.0.428/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

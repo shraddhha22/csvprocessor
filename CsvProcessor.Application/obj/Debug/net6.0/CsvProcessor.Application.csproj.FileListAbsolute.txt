@@ -1,0 +1,15 @@
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/bin/Debug/net6.0/CsvProcessor.Application.deps.json
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/bin/Debug/net6.0/CsvProcessor.Application.dll
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/bin/Debug/net6.0/CsvProcessor.Application.pdb
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/bin/Debug/net6.0/CsvProcessor.Domain.dll
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/bin/Debug/net6.0/CsvProcessor.Domain.pdb
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.csproj.AssemblyReference.cache
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.AssemblyInfoInputs.cache
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.AssemblyInfo.cs
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.csproj.CoreCompileInputs.cache
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.csproj.CopyComplete
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.dll
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/refint/CsvProcessor.Application.dll
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/CsvProcessor.Application.pdb
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/obj/Debug/net6.0/ref/CsvProcessor.Application.dll

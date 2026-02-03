@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "8qjD2ERv8zJi/urvz/FpfsOkcsg2nOVHjYQry2Y6DDRvUNQ7DL313h8WTb+iy+gklt3BFryCOjv7ar9B7xfhhw==",
+  "success": true,
+  "projectFilePath": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Application/CsvProcessor.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/vedant-naidu/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/6.0.0/microsoft.extensions.dependencyinjection.abstractions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

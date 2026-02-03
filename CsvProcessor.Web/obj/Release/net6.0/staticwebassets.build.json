@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "Hash": "YjkW2OLPZaM5rUgCksnfY2SJfnzxhrfeZFUfnBJA6qc=",
+  "Source": "CsvProcessor.Web",
+  "BasePath": "_content/CsvProcessor.Web",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CsvProcessor.Web/wwwroot",
+      "Source": "CsvProcessor.Web",
+      "ContentRoot": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/wwwroot/",
+      "BasePath": "_content/CsvProcessor.Web",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/wwwroot/css/site.css",
+      "SourceId": "CsvProcessor.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/wwwroot/",
+      "BasePath": "_content/CsvProcessor.Web",
+      "RelativePath": "css/site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/site.css"
+    },
+    {
+      "Identity": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/wwwroot/js/site.js",
+      "SourceId": "CsvProcessor.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Web/wwwroot/",
+      "BasePath": "_content/CsvProcessor.Web",
+      "RelativePath": "js/site.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/js/site.js"
+    }
+  ]
+}

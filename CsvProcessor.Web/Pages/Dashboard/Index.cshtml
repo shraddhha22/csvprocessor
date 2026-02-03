@@ -1,0 +1,188 @@
+@page
+@model CsvProcessor.Web.Pages.Dashboard.IndexModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container">
+    <h2 class="mb-4">CSV File Processing Dashboard</h2>
+
+    @if (!string.IsNullOrEmpty(Model.SuccessMessage))
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @Model.SuccessMessage
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @Model.ErrorMessage
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <!-- Start Processing Section -->
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">Start File Processing</h5>
+        </div>
+        <div class="card-body">
+            <form method="post" asp-page-handler="StartProcessing">
+                <div class="row">
+                    <div class="col-md-9">
+                        <input type="text" asp-for="FilePath" class="form-control"
+                               placeholder="Enter network file path (e.g., /home/user/data/sample.csv)" />
+                    </div>
+                    <div class="col-md-3">
+                        <button type="submit" class="btn btn-success w-100">
+                            <i class="bi bi-play-fill"></i> Start Processing
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Processing Jobs List -->
+    <div class="card">
+        <div class="card-header bg-secondary text-white">
+            <h5 class="mb-0">Processed Files</h5>
+        </div>
+        <div class="card-body">
+            @if (Model.Jobs.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>File Name</th>
+                                <th>Status</th>
+                                <th>Progress</th>
+                                <th>Created At</th>
+                                <th>Completed At</th>
+                                <th>Error</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var job in Model.Jobs)
+                            {
+                                <tr>
+                                    <td>@job.FileName</td>
+                                    <td>
+                                        @switch (job.Status)
+                                        {
+                                            case "InProgress":
+                                                <span class="badge bg-warning text-dark">In Progress</span>
+                                                break;
+                                            case "Completed":
+                                                <span class="badge bg-success">Completed</span>
+                                                break;
+                                            case "Error":
+                                                <span class="badge bg-danger">Error</span>
+                                                break;
+                                            default:
+                                                <span class="badge bg-secondary">@job.Status</span>
+                                                break;
+                                        }
+                                    </td>
+                                    <td>
+                                        <div class="progress" style="height: 20px;">
+                                            @{
+                                                var progress = job.TotalRows > 0
+                                                    ? (int)((double)job.ProcessedRows / job.TotalRows * 100)
+                                                    : 0;
+                                            }
+                                            <div class="progress-bar @(job.Status == "Completed" ? "bg-success" : job.Status == "Error" ? "bg-danger" : "bg-info")"
+                                                 role="progressbar"
+                                                 style="width: @progress%;"
+                                                 aria-valuenow="@progress"
+                                                 aria-valuemin="0"
+                                                 aria-valuemax="100">
+                                                @job.ProcessedRows / @job.TotalRows
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>@job.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss")</td>
+                                    <td>@(job.CompletedAt?.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss") ?? "-")</td>
+                                    <td>
+                                        @if (!string.IsNullOrEmpty(job.ErrorMessage))
+                                        {
+                                            <span class="text-danger" title="@job.ErrorMessage">
+                                                @(job.ErrorMessage.Length > 30 ? job.ErrorMessage.Substring(0, 30) + "..." : job.ErrorMessage)
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span>-</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="text-center text-muted py-4">
+                    <p>No files processed yet. Enter a file path above to start processing.</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Prevent double-submission of the form with flag tracking
+        let formSubmitted = false;
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.querySelector('form[asp-page-handler="StartProcessing"]');
+            const submitButton = form?.querySelector('button[type="submit"]');
+            const filePathInput = form?.querySelector('input[asp-for="FilePath"]');
+
+            if (form && submitButton) {
+                form.addEventListener('submit', function(e) {
+                    // Check if form was already submitted
+                    if (formSubmitted) {
+                        e.preventDefault();
+                        return false;
+                    }
+
+                    // Check if file path is empty
+                    if (!filePathInput || !filePathInput.value.trim()) {
+                        e.preventDefault();
+                        return false;
+                    }
+
+                    // Mark as submitted and disable button
+                    formSubmitted = true;
+                    submitButton.disabled = true;
+                    submitButton.innerHTML = '<i class="bi bi-hourglass-split"></i> Processing...';
+                });
+
+                // Reset flag if user manually clears the input (navigation away and back)
+                window.addEventListener('pageshow', function() {
+                    formSubmitted = false;
+                    submitButton.disabled = false;
+                    submitButton.innerHTML = '<i class="bi bi-play-fill"></i> Start Processing';
+                });
+            }
+        });
+
+        // Auto-refresh page every 5 seconds if there are in-progress jobs
+        // Use window.location.href to force a GET request instead of reload()
+        // which would re-POST the form data and create duplicate jobs
+        @if (Model.Jobs.Any(j => j.Status == "InProgress"))
+        {
+            <text>
+            setTimeout(function() {
+                window.location.href = window.location.pathname;
+            }, 5000);
+            </text>
+        }
+    </script>
+}

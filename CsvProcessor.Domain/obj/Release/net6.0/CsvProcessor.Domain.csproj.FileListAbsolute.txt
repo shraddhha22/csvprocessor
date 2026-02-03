@@ -1,0 +1,12 @@
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/bin/Release/net6.0/CsvProcessor.Domain.deps.json
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/bin/Release/net6.0/CsvProcessor.Domain.dll
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/bin/Release/net6.0/CsvProcessor.Domain.pdb
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/CsvProcessor.Domain.csproj.AssemblyReference.cache
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/CsvProcessor.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/CsvProcessor.Domain.AssemblyInfoInputs.cache
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/CsvProcessor.Domain.AssemblyInfo.cs
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/CsvProcessor.Domain.csproj.CoreCompileInputs.cache
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/CsvProcessor.Domain.dll
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/refint/CsvProcessor.Domain.dll
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/CsvProcessor.Domain.pdb
+/home/vedant-naidu/Documents/SHRADDHA/assignment/document-processor/CsvProcessorApp/CsvProcessor.Domain/obj/Release/net6.0/ref/CsvProcessor.Domain.dll
